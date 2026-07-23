@@ -1,0 +1,14 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: vif
+      POSTGRES_PASSWORD: vif
+      POSTGRES_DB: vif_marketplace
+    ports:
+      - "5432:5432"
+    volumes:
+      - vif_pg_data:/var/lib/postgresql/data
+
+volumes:
+  vif_pg_data:
